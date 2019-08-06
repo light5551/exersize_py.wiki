@@ -36,7 +36,7 @@ a = 1
     },
     {
       "name":"number2",
-      "value": 2
+      "value": "2"
     }
 ],
 "vars":[
